@@ -166,7 +166,7 @@
             "open_issues": 10,
             "owner": "google-deepmind",
             "repo": "funsearch",
-            "stars": 1160,
+            "stars": 1162,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -208,7 +208,7 @@
             "open_issues": 0,
             "owner": "ai4co",
             "repo": "reevo",
-            "stars": 311,
+            "stars": 312,
             "topics": [
               "ant-colony-optimization",
               "automatic-algorithm-generation",
@@ -840,11 +840,11 @@
             "id": 984420869,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T06:10:42Z",
+            "last_commit": "2026-12-01T02:34:15Z",
             "open_issues": 2,
             "owner": "SakanaAI",
             "repo": "ALE-Bench",
-            "stars": 241,
+            "stars": 242,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -882,11 +882,11 @@
             "id": 984096689,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T02:40:36Z",
-            "open_issues": 104,
+            "last_commit": "2026-12-01T01:16:55Z",
+            "open_issues": 105,
             "owner": "algorithmicsuperintelligence",
             "repo": "openevolve",
-            "stars": 7892,
+            "stars": 7908,
             "topics": [
               "alpha-evolve",
               "alphacode",
@@ -1175,11 +1175,11 @@
             "id": 1058901043,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T13:47:35Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-30T19:38:00Z",
+            "open_issues": 1,
             "owner": "SakanaAI",
             "repo": "ShinkaEvolve",
-            "stars": 1556,
+            "stars": 1562,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -1242,7 +1242,7 @@
             "open_issues": 0,
             "owner": "inter-science",
             "repo": "codeevolve",
-            "stars": 159,
+            "stars": 160,
             "topics": [
               "alpha-evolve",
               "alphaevolve",
@@ -1421,7 +1421,7 @@
             "open_issues": 1,
             "owner": "ZBoyn",
             "repo": "G-LNS",
-            "stars": 31,
+            "stars": 30,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -1510,7 +1510,7 @@
             "open_issues": 35,
             "owner": "skydiscover-ai",
             "repo": "skydiscover",
-            "stars": 777,
+            "stars": 780,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -1531,7 +1531,7 @@
             "open_issues": 35,
             "owner": "skydiscover-ai",
             "repo": "skydiscover",
-            "stars": 777,
+            "stars": 780,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -1913,7 +1913,7 @@
             "open_issues": 8,
             "owner": "Minw913",
             "repo": "FrontierOR",
-            "stars": 49,
+            "stars": 50,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -1931,10 +1931,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-05-21T04:48:30Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "dsbx7",
             "repo": "DynaSchedBench",
-            "stars": 7,
+            "stars": 8,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -2025,7 +2025,7 @@
             "open_issues": 32,
             "owner": "Human-Agent-Society",
             "repo": "CORAL",
-            "stars": 1155,
+            "stars": 1161,
             "topics": [
               "agent-framework",
               "agent-orchestration",
@@ -2677,7 +2677,7 @@
             "open_issues": 0,
             "owner": "NineAbyss",
             "repo": "OR-License",
-            "stars": 148,
+            "stars": 156,
             "topics": []
           },
           "first_seen": "2026-11-18T03:44:42.868Z"
@@ -3136,7 +3136,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:33:58.352Z",
+    "last_updated": "2026-12-01T10:59:30.341Z",
     "original_repository_info": {
       "archived": false,
       "description": "Recent research papers about Foundation Models for Combinatorial Optimization",
@@ -3148,7 +3148,7 @@
       "open_issues": 0,
       "owner": "ai4co",
       "repo": "awesome-fm4co",
-      "stars": 598,
+      "stars": 599,
       "topics": [
         "awesome",
         "awesome-list",
