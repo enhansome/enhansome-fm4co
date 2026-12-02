@@ -19,7 +19,7 @@
             "open_issues": 12,
             "owner": "microsoft",
             "repo": "OptiGuide",
-            "stars": 736,
+            "stars": 737,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -61,7 +61,7 @@
             "open_issues": 6,
             "owner": "google-deepmind",
             "repo": "opro",
-            "stars": 792,
+            "stars": 793,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -103,7 +103,7 @@
             "open_issues": 4,
             "owner": "teshnizi",
             "repo": "OptiMUS",
-            "stars": 311,
+            "stars": 312,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -297,7 +297,7 @@
             "open_issues": 7,
             "owner": "FeiLiu36",
             "repo": "EoH",
-            "stars": 383,
+            "stars": 384,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -840,7 +840,7 @@
             "id": 984420869,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T02:34:15Z",
+            "last_commit": "2026-12-01T18:53:28Z",
             "open_issues": 2,
             "owner": "SakanaAI",
             "repo": "ALE-Bench",
@@ -882,11 +882,11 @@
             "id": 984096689,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T01:16:55Z",
+            "last_commit": "2026-12-02T16:01:37Z",
             "open_issues": 105,
             "owner": "algorithmicsuperintelligence",
             "repo": "openevolve",
-            "stars": 7908,
+            "stars": 7921,
             "topics": [
               "alpha-evolve",
               "alphacode",
@@ -1176,10 +1176,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-30T19:38:00Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "SakanaAI",
             "repo": "ShinkaEvolve",
-            "stars": 1562,
+            "stars": 1566,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -1463,7 +1463,7 @@
             "open_issues": 0,
             "owner": "qiliuchn",
             "repo": "OR-Agent",
-            "stars": 10,
+            "stars": 11,
             "topics": [
               "agentic-ai",
               "ai-for-science",
@@ -1510,7 +1510,7 @@
             "open_issues": 35,
             "owner": "skydiscover-ai",
             "repo": "skydiscover",
-            "stars": 780,
+            "stars": 782,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -1531,7 +1531,7 @@
             "open_issues": 35,
             "owner": "skydiscover-ai",
             "repo": "skydiscover",
-            "stars": 780,
+            "stars": 782,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -1910,10 +1910,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-07T05:41:21Z",
-            "open_issues": 8,
+            "open_issues": 9,
             "owner": "Minw913",
             "repo": "FrontierOR",
-            "stars": 50,
+            "stars": 51,
             "topics": []
           },
           "first_seen": "2026-08-28T06:11:23.628Z"
@@ -2025,7 +2025,7 @@
             "open_issues": 32,
             "owner": "Human-Agent-Society",
             "repo": "CORAL",
-            "stars": 1161,
+            "stars": 1163,
             "topics": [
               "agent-framework",
               "agent-orchestration",
@@ -2674,10 +2674,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-07T14:56:29Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "NineAbyss",
             "repo": "OR-License",
-            "stars": 156,
+            "stars": 162,
             "topics": []
           },
           "first_seen": "2026-11-18T03:44:42.868Z"
@@ -3136,7 +3136,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:59:30.341Z",
+    "last_updated": "2026-12-02T17:37:47.955Z",
     "original_repository_info": {
       "archived": false,
       "description": "Recent research papers about Foundation Models for Combinatorial Optimization",
